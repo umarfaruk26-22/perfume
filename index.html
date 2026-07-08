@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Essence | Elite Haute Parfumerie</title>
+  <meta name="description" content="Discover Luxury Essence, a premium luxury perfume brand offering exquisite scents crafted with raw ingredients, long-lasting projection, and sophisticated packaging.">
+  
+  <!-- Premium Google Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for Luxury Styling -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Premium Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================
+       SCROLL PROGRESS BAR
+       ======================== -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+  <!-- ========================
+       PRELOADER / LOADING SCREEN
+       ======================== -->
+  <div id="preloader" class="preloader-overlay">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <span class="logo-serif">LUXURY</span>
+        <span class="logo-sans">ESSENCE</span>
+      </div>
+      <div class="preloader-spinner-box">
+        <div class="preloader-spinner"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================
+       STICKY NAVIGATION BAR
+       ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-main">LUXURY ESSENCE</span>
+        <span class="logo-sub">PARIS</span>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#collection" class="nav-link">Collection</a></li>
+        <li class="nav-item"><a href="#featured" class="nav-link">Featured</a></li>
+        <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========================
+       HERO SECTION
+       ======================= -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content fade-in-up">
+        <h5 class="hero-subtitle">HAUTE PARFUMERIE</h5>
+        <h1 class="hero-title">The Art of <br><span class="text-gold">Scent Crafting</span></h1>
+        <p class="hero-desc">Indulge in olfactory masterpieces, crafted by elite perfumers using the world’s most precious ingredients. Designed to linger in memories long after you have departed.</p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-gold ripple-btn">
+            <span>Explore Collection</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#about" class="btn btn-outline">
+            <span>Our Story</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Elegant Scroll Indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="mouse-wheel"></span>
+      <span class="mouse-text">Scroll Down</span>
+    </a>
+  </section>
+
+  <!-- ========================
+       ABOUT BRAND SECTION
+       ======================== -->
+  <section id="about" class="about-section scroll-anim-trigger">
+    <div class="section-container">
+      <div class="about-grid">
+        
+        <!-- Left Side: Brand Narrative -->
+        <div class="about-text-wrapper scroll-reveal-left">
+          <span class="section-subtitle gold-gradient-text">OUR HERITAGE</span>
+          <h2 class="section-title">Elixir of Pure Craftsmanship</h2>
+          <div class="divider-gold"></div>
+          <p class="about-desc">
+            Since our inception, Luxury Essence has stood at the crossroads of classic tradition and modern innovation. Each bottle is a curated symphony, meticulously formulated by master noses who source rare raw materials from the high valleys of Grasse to the heart of the East.
+          </p>
+          
+          <div class="brand-values">
+            <div class="value-item">
+              <i class="fa-solid fa-gem value-icon"></i>
+              <div>
+                <h4>Our Mission</h4>
+                <p>To design olfactory narratives that embody grace, distinction, and timeless luxury.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-eye value-icon"></i>
+              <div>
+                <h4>Our Vision</h4>
+                <p>To define the gold standard of high-perfumery by blending ancient apothecary arts with modern style.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Animated Statistics Counters -->
+          <div class="stats-grid" id="stats-counter-section">
+            <div class="stat-card">
+              <h3 class="stat-number" data-target="1920">0</h3>
+              <p class="stat-label">Founded</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-number" data-target="45">0</h3>
+              <p class="stat-label">Signature Blends</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-number" data-target="120">0</h3>
+              <p class="stat-label">Boutiques Worldwide</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right Side: Double Image Overlay -->
+        <div class="about-image-wrapper scroll-reveal-right">
+          <div class="image-box primary-image-box">
+            <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&q=80&w=600" alt="Master perfumer formulating scents" class="about-img main-img lazy-img" loading="lazy">
+          </div>
+          <div class="image-box secondary-image-box">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&q=80&w=400" alt="Luxury perfume ingredients bottle" class="about-img accent-img lazy-img" loading="lazy">
+          </div>
+          <div class="luxury-badge">
+            <span class="badge-year">100%</span>
+            <span class="badge-text">Authentic Oils</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       PERFUME COLLECTION SECTION
+       ======================== -->
+  <section id="collection" class="collection-section scroll-anim-trigger">
+    <div class="section-container">
+      
+      <div class="section-header text-center">
+        <span class="section-subtitle gold-gradient-text">THE COLLECTION</span>
+        <h2 class="section-title">Discover Your Signature Scent</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-desc">Filter by category or type search terms to uncover your ideal fragrance profile.</p>
+      </div>
+
+      <!-- Live Search & Category Filters Bar -->
+      <div class="collection-filters-bar scroll-reveal-up">
+        <div class="search-input-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="perfume-search" placeholder="Search by name, brand, or fragrance notes..." aria-label="Search perfumes">
+          <button id="clear-search" class="clear-search-btn" aria-label="Clear search"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="category-tabs" id="category-tabs">
+          <button class="category-tab active" data-category="all">All Scents</button>
+          <button class="category-tab" data-category="floral">Floral</button>
+          <button class="category-tab" data-category="woody">Woody</button>
+          <button class="category-tab" data-category="oriental">Oriental</button>
+          <button class="category-tab" data-category="fresh">Fresh</button>
+          <button class="category-tab" data-category="citrus">Citrus</button>
+        </div>
+      </div>
+
+      <!-- Perfume Collection Grid -->
+      <div class="collection-grid-container">
+        
+        <!-- Loading Skeleton (Shimmer CSS) -->
+        <div class="collection-loading-skeleton" id="collection-loader">
+          <!-- Repeat 6 times for grid loading -->
+          <div class="skeleton-card">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-text line-1"></div>
+            <div class="skeleton-text line-2"></div>
+            <div class="skeleton-text line-3"></div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-text line-1"></div>
+            <div class="skeleton-text line-2"></div>
+            <div class="skeleton-text line-3"></div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-text line-1"></div>
+            <div class="skeleton-text line-2"></div>
+            <div class="skeleton-text line-3"></div>
+          </div>
+        </div>
+
+        <!-- Dynamic Content Grid -->
+        <div class="perfume-grid" id="perfume-grid">
+          <!-- Perfume Cards populated by Vanilla JS -->
+        </div>
+
+        <!-- No Results Warning -->
+        <div class="no-results-box hidden" id="no-results">
+          <i class="fa-solid fa-wind-warning fa-3x mb-3 text-gold"></i>
+          <h3>No Scents Match Your Criteria</h3>
+          <p>Try refining your search keyword or switching categories.</p>
+          <button class="btn btn-gold mt-3" id="reset-filters-btn">View All Scents</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       FEATURED COLLECTION
+       ======================== -->
+  <section id="featured" class="featured-section scroll-anim-trigger">
+    <div class="section-container">
+      
+      <div class="section-header text-center">
+        <span class="section-subtitle gold-gradient-text">LES EXCLUSIFS</span>
+        <h2 class="section-title">Featured Masterpieces</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-desc">Our master perfumers’ most coveted releases. Exquisite signature formulas designed for the true connoisseur.</p>
+      </div>
+
+      <!-- Featured Perfume Row (Alternating Grids) -->
+      <div class="featured-list" id="featured-list">
+        <!-- Rendered dynamically by script.js -->
+        <div class="featured-loading-box text-center">
+          <i class="fa-solid fa-circle-notch fa-spin fa-2x text-gold"></i>
+          <p class="mt-2 text-muted">Curating featured collections...</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       WHY CHOOSE US SECTION
+       ======================== -->
+  <section class="why-us-section scroll-anim-trigger">
+    <div class="section-container">
+      
+      <div class="section-header text-center">
+        <span class="section-subtitle gold-gradient-text">THE BENCHMARK</span>
+        <h2 class="section-title">The Art of Pure Perfection</h2>
+        <div class="divider-gold center"></div>
+      </div>
+
+      <div class="why-us-grid">
+        
+        <!-- Feature 1 -->
+        <div class="feature-card scroll-reveal-left">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-mortar-pestle"></i>
+          </div>
+          <h3 class="feature-title">Premium Ingredients</h3>
+          <p class="feature-desc">We hand-select pure botanical essences and rare oils from certified global organic growers to capture the raw power of nature.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card scroll-reveal-left" style="transition-delay: 0.1s;">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-hourglass-half"></i>
+          </div>
+          <h3 class="feature-title">Long Lasting</h3>
+          <p class="feature-desc">Engineered with high perfume concentrations (Extrait de Parfum & Parfum) ensuring scent projection that outlasts the day.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card scroll-reveal-right" style="transition-delay: 0.2s;">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-gift"></i>
+          </div>
+          <h3 class="feature-title">Luxury Packaging</h3>
+          <p class="feature-desc">Housed in heavy crystal vessels with precision gold caps and silk-lined presentation boxes worthy of collector status.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card scroll-reveal-right" style="transition-delay: 0.3s;">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-earth-americas"></i>
+          </div>
+          <h3 class="feature-title">Worldwide Shipping</h3>
+          <p class="feature-desc">Securely packaged and temperature-controlled white-glove transport shipped to over 150 countries with express tracking.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       TESTIMONIALS SECTION
+       ======================== -->
+  <section id="testimonials" class="testimonials-section scroll-anim-trigger">
+    <div class="section-container">
+      
+      <div class="section-header text-center">
+        <span class="section-subtitle gold-gradient-text">VOICES OF ELITE</span>
+        <h2 class="section-title">Olfactory Memoirs</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-desc">Read reviews left by high-profile perfume enthusiasts and luxury curators.</p>
+      </div>
+
+      <!-- Testimonials Container -->
+      <div class="testimonials-wrapper scroll-reveal-up">
+        <div class="testimonials-carousel" id="testimonials-carousel">
+          <!-- Populated Dynamically by script.js -->
+        </div>
+
+        <!-- Carousel Navigation Controls -->
+        <div class="carousel-controls">
+          <button id="prev-testimonial" class="carousel-btn" aria-label="Previous Review"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel-dots" id="carousel-dots"></div>
+          <button id="next-testimonial" class="carousel-btn" aria-label="Next Review"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       CONTACT FORM SECTION
+       ======================== -->
+  <section id="contact" class="contact-section scroll-anim-trigger">
+    <div class="section-container">
+      <div class="contact-grid">
+        
+        <!-- Left: Contact Details and Brand Aesthetics -->
+        <div class="contact-info-wrapper scroll-reveal-left">
+          <span class="section-subtitle gold-gradient-text">ENGAGE WITH US</span>
+          <h2 class="section-title">Schedule a Consultation</h2>
+          <div class="divider-gold"></div>
+          <p class="contact-intro">
+            Need guidance finding your custom fragrance blend or ordering customized collection gifts? Contact our private concierge desks in Paris or Geneva.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-card">
+              <i class="fa-solid fa-location-dot channel-icon"></i>
+              <div>
+                <h5>Salons & Ateliers</h5>
+                <p>Place Vendôme, Paris, France</p>
+              </div>
+            </div>
+
+            <div class="channel-card">
+              <i class="fa-solid fa-phone channel-icon"></i>
+              <div>
+                <h5>Private Concierge</h5>
+                <p>+33 (0) 1 40 20 50 50 (Mon-Sat)</p>
+              </div>
+            </div>
+
+            <div class="channel-card">
+              <i class="fa-solid fa-envelope channel-icon"></i>
+              <div>
+                <h5>Enquiries</h5>
+                <p>concierge@luxuryessence.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="luxury-seal-box">
+            <i class="fa-solid fa-crown seal-icon"></i>
+            <div>
+              <h6>MEMBRE DU COMITÉ COLBERT</h6>
+              <p>Promoting French luxury globally since 1954.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Elegant Glassmorphism Contact Form -->
+        <div class="contact-form-wrapper scroll-reveal-right">
+          <div class="glass-form-card">
+            <h3>Send A Message</h3>
+            <p class="form-subtext">Our average response time for boutique inquiries is 2 hours.</p>
+            
+            <form id="perfume-contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <div class="input-field-box">
+                  <i class="fa-solid fa-user input-icon"></i>
+                  <input type="text" id="contact-name" placeholder="Johnathan Doe" required>
+                </div>
+                <span class="error-msg" id="name-error">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <div class="input-field-box">
+                  <i class="fa-solid fa-envelope input-icon"></i>
+                  <input type="email" id="contact-email" placeholder="john@example.com" required>
+                </div>
+                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <div class="input-field-box">
+                  <i class="fa-solid fa-pen-nib input-icon"></i>
+                  <input type="text" id="contact-subject" placeholder="Fragrance consultation, Corporate events..." required>
+                </div>
+                <span class="error-msg" id="subject-error">Please specify a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <div class="input-field-box textarea-box">
+                  <i class="fa-solid fa-message input-icon"></i>
+                  <textarea id="contact-message" rows="5" placeholder="Tell us about your olfactory preference..." required></textarea>
+                </div>
+                <span class="error-msg" id="message-error">Please enter your message.</span>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full ripple-btn" id="contact-submit-btn">
+                <span>Submit Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+       ======================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="section-container footer-grid">
+        
+        <!-- Column 1: Brand Info -->
+        <div class="footer-column brand-col">
+          <a href="#home" class="footer-logo">
+            <span class="logo-main">LUXURY ESSENCE</span>
+            <span class="logo-sub">PARIS</span>
+          </a>
+          <p class="brand-bio">
+            A standard of high perfumery dedicated to elegance, curation, and the fine chemistry of raw, premium ingredients. Since 1920.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Follow Luxury Essence on Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Follow Luxury Essence on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Follow Luxury Essence on Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="Follow Luxury Essence on X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Navigation -->
+        <div class="footer-column">
+          <h4 class="footer-header">Sitemap</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Brand</a></li>
+            <li><a href="#collection">Perfume Collection</a></li>
+            <li><a href="#featured">Featured Blends</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact Concierge</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Fragrance Families -->
+        <div class="footer-column">
+          <h4 class="footer-header">Families</h4>
+          <ul class="footer-links">
+            <li><a href="#collection" data-target-cat="floral">Floral & Powdery</a></li>
+            <li><a href="#collection" data-target-cat="woody">Woody & Spicy</a></li>
+            <li><a href="#collection" data-target-cat="oriental">Oriental & Amber</a></li>
+            <li><a href="#collection" data-target-cat="fresh">Fresh & Oceanic</a></li>
+            <li><a href="#collection" data-target-cat="citrus">Citrus & Aromatic</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Newsletter -->
+        <div class="footer-column newsletter-col">
+          <h4 class="footer-header">Newsletter</h4>
+          <p class="newsletter-desc">Subscribe to receive private invitations to new scent releases and boutique exhibitions.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully. Welcome to our private list.'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required aria-label="Newsletter email">
+            <button type="submit" aria-label="Subscribe to Newsletter"><i class="fa-solid fa-chevron-right"></i></button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="section-container footer-bottom-flex">
+        <p class="copyright">&copy; 2026 Luxury Essence. All rights reserved. Created with absolute craftsmanship.</p>
+        <div class="footer-policies">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Sale</a>
+          <a href="#">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================
+       PERFUME DETAILS MODAL (POPUP)
+       ======================== -->
+  <div id="details-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close details modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <div class="modal-body-grid">
+        <!-- Left: Image Panel -->
+        <div class="modal-image-panel">
+          <div class="modal-image-container">
+            <img src="" id="modal-perfume-img" alt="Perfume Bottle Detail" class="modal-perfume-img">
+          </div>
+        </div>
+
+        <!-- Right: Information Content -->
+        <div class="modal-info-panel">
+          <div class="modal-header-info">
+            <span class="modal-brand" id="modal-perfume-brand">BRAND NAME</span>
+            <h2 class="modal-title" id="modal-perfume-name">Perfume Name</h2>
+            <span class="modal-category" id="modal-perfume-category">Woody</span>
+          </div>
+
+          <div class="modal-price-box">
+            <span class="price-label">ESTIMATED PRICE</span>
+            <span class="modal-price" id="modal-perfume-price">$0.00</span>
+          </div>
+
+          <div class="modal-divider"></div>
+
+          <div class="modal-desc-box">
+            <h4>Description</h4>
+            <p id="modal-perfume-desc">Detailed descriptions of notes and story will load here.</p>
+          </div>
+
+          <div class="modal-divider"></div>
+
+          <!-- Fragrance Notes Breakdown -->
+          <div class="notes-breakdown">
+            <h4>Olfactory Pyramid</h4>
+            <div class="pyramid-grid">
+              <div class="pyramid-segment">
+                <span class="pyramid-label"><i class="fa-solid fa-wind text-gold"></i> Top Notes</span>
+                <span class="pyramid-val" id="modal-notes-top">Bergamot, Lavender</span>
+              </div>
+              <div class="pyramid-segment">
+                <span class="pyramid-label"><i class="fa-solid fa-leaf text-gold"></i> Heart Notes</span>
+                <span class="pyramid-val" id="modal-notes-heart">Cedarwood, Jasmine</span>
+              </div>
+              <div class="pyramid-segment">
+                <span class="pyramid-label"><i class="fa-solid fa-tree text-gold"></i> Base Notes</span>
+                <span class="pyramid-val" id="modal-notes-base">Ambergris, Oakmoss, Musk</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-divider"></div>
+
+          <!-- Performance Gauges -->
+          <div class="performance-metrics">
+            <div class="metric-item">
+              <div class="metric-info">
+                <span>Longevity</span>
+                <span id="modal-longevity-val">Very Long Lasting (9/10)</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="modal-longevity-bar" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-info">
+                <span>Projection</span>
+                <span id="modal-projection-val">Strong (8/10)</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="modal-projection-bar" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-actions-box">
+            <button class="btn btn-gold ripple-btn btn-modal-order" onclick="alert('Private boutique reservation generated. Our concierge will contact you shortly.')">
+              <span>Reserve Bottle</span>
+              <i class="fa-solid fa-store"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================
+       SCROLL-TO-TOP BUTTON
+       ======================== -->
+  <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+    <svg class="scroll-svg" width="40" height="40" viewBox="0 0 40 40">
+      <circle class="scroll-circle" cx="20" cy="20" r="18" fill="none" stroke="#d4af37" stroke-width="2"></circle>
+    </svg>
+  </button>
+
+  <!-- ========================
+       TOAST ALERTS CONTAINER
+       ======================== -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Firebase Modular Setup & Client Actions -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
